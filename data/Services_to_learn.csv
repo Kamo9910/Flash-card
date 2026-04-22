@@ -1,0 +1,22 @@
+Cloud_Service,Definition
+Lambda,a serverless event-driven compute service
+Fargate,a serverless pay-as-you-go compute engine for containers
+Cloudformation,an Infrastructure as Code (IaC) service that allows you to model provision
+Amazon S3, cloud-based foundational containers designed to store secure and retrieve any amount of data including objects up to 5 TB in size
+Elastic Load balancer,automatically distributes incoming application traffic across multiple targets—such as EC2 instances containers and IP addresses—across one or more Availability Zones
+Gateway load balancer,a specialized AWS service designed to deploy scale and manage third-party virtual appliances such as firewalls intrusion detection/prevention systems (IDS/IPS) and deep packet inspection systems
+CloudTrail, a governance and auditing service that records AWS API calls and user activity across infrastructure including console CLI and SDK actions
+AWS Xray sampling,the process of deciding which incoming requests to record (trace) and which to ignore
+Codecommit,a fully managed source control service that hosts secure highly scalable private Git-based repositories
+CodeBuild,a fully managed continuous integration service that compiles source code runs tests and produces deployable software packages eliminating the need to manage build servers
+codestar,a cloud-based service designed to accelerate application development on AWS by creating managing and working with software development projects through a unified user interface.
+ElastiCache,a fully managed in-memory data store and caching service designed to improve application performance by reducing database load
+Relational Database Service, a fully managed cost-effective service that simplifies setting up operating and scaling relational databases in the cloud
+IAM,a secure AWS service used to control authentication (who) and authorization (what) across AWS resources
+AWS KMS, a managed security service that enables easy creation control and management of cryptographic keys used to encrypt/sign data across AWS services and applications
+Secrete Manager,a secure service that manages retrieves and rotates credentials—such as database passwords API keys and OAuth tokens—throughout their lifecycle
+Parameter Store,a secure hierarchical storage service for configuration data and secret management
+SSe-KMS, an AWS encryption method that protects data at rest in services like S3 or EBS using customer-managed or AWS-managed keys
+SSE-S3,the default encryption method for Amazon S3 that protects data at rest using AES-256 encryption where AWS manages both the data keys and master keys
+VPC Endpoint,enables private connectivity between an Amazon VPC and supported AWS services or VPC endpoint services powered by AWS PrivateLink without requiring an internet gateway
+Network Access Control Lists,an optional stateless layer of security for VPC subnets that act as firewalls to control inbound and outbound traffic at the subnet level

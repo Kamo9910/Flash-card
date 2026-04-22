@@ -1,0 +1,41 @@
+Cloud_Service,Definition
+Lambda,a serverless event-driven compute service
+Fargate,a serverless pay-as-you-go compute engine for containers
+EC2,provides secure resizable virtual servers (instances) in the AWS cloud
+Elastic Beanstalk, Platform-as-a-Service (PaaS) that simplifies the deployment management
+Cloudformation,an Infrastructure as Code (IaC) service that allows you to model provision
+Cloudfront,a fast secure and programmable CDN service provided by AWS
+Amazon S3, cloud-based foundational containers designed to store secure and retrieve any amount of data including objects up to 5 TB in size
+Api Gateway,a management tool acting as a single entry point between clients and backend microservices handling routing security and traffic management
+Cloudwatch,a monitoring and observability service designed for DevOps engineers and IT managers to track and analyze AWS resources and applications in real-time
+Appsync,a monitoring and observability service designed for DevOps engineers and IT managers to monitor and analyze AWS resources and applications in real-time
+EBS,provides high-performance persistent block-level storage volumes for use with Amazon EC2 instances
+Elastic File System,a serverless fully elastic network file system(NFS) that enables shared scalable file storage for AWS compute services and on-premises resources
+Elastic Load balancer,automatically distributes incoming application traffic across multiple targets—such as EC2 instances containers and IP addresses—across one or more Availability Zones
+Application load balancer, a flexible intelligent proxy that routes HTTP/HTTPS traffic to multiple targets—EC2 instances containers Lambda functions and IP addresses
+Network load balancer,operates at the OSI model's transport layer (Layer 4) handling millions of requests per second by distributing TCP/UDP traffic across multiple servers containers or virtual machines
+Gateway load balancer,a specialized AWS service designed to deploy scale and manage third-party virtual appliances such as firewalls intrusion detection/prevention systems (IDS/IPS) and deep packet inspection systems
+AWS WAF,a managed security service that protects web applications from common exploits such as SQL injection and cross-site scripting (XSS) by monitoring HTTP(S) requests
+CloudTrail, a governance and auditing service that records AWS API calls and user activity across infrastructure including console CLI and SDK actions
+AWS Xray, a distributed tracing service that analyzes and debugs production applications particularly microservices architectures to identify performance bottlenecks and errors
+AWS Xray sampling,the process of deciding which incoming requests to record (trace) and which to ignore
+CodeDeploy, a fully managed deployment service that automates software releases to various compute services—EC2 on-premises servers Lambda and ECS—minimizing downtime and manual errors
+Codepipeline,a fully managed continuous delivery (CD) service that automates the release process for software applications
+Codecommit,a fully managed source control service that hosts secure highly scalable private Git-based repositories
+CodeBuild,a fully managed continuous integration service that compiles source code runs tests and produces deployable software packages eliminating the need to manage build servers
+codestar,a cloud-based service designed to accelerate application development on AWS by creating managing and working with software development projects through a unified user interface.
+CodeArtifact,a fully managed secure artifact repository service that enables organizations to store publish and share software packages
+ElastiCache,a fully managed in-memory data store and caching service designed to improve application performance by reducing database load
+Relational Database Service, a fully managed cost-effective service that simplifies setting up operating and scaling relational databases in the cloud
+IAM,a secure AWS service used to control authentication (who) and authorization (what) across AWS resources
+AWS KMS, a managed security service that enables easy creation control and management of cryptographic keys used to encrypt/sign data across AWS services and applications
+Secrete Manager,a secure service that manages retrieves and rotates credentials—such as database passwords API keys and OAuth tokens—throughout their lifecycle
+Parameter Store,a secure hierarchical storage service for configuration data and secret management
+Step function,a serverless visual workflow orchestration service that enables developers to build resilient distributed applications automate IT processes and orchestrate microservices using drag-and-drop workflows
+Amazon Aurora, a fully managed high-performance relational database engine compatible with MySQL and PostgreSQL
+SSe-KMS, an AWS encryption method that protects data at rest in services like S3 or EBS using customer-managed or AWS-managed keys
+SSE-S3,the default encryption method for Amazon S3 that protects data at rest using AES-256 encryption where AWS manages both the data keys and master keys
+SSE-C,a cloud storage security feature (notably in Amazon S3) where the user manages their own AES-256 encryption keys while the cloud provider manages the encryption and decryption processes during data read/write
+Certificate Manager, a managed service that provisions manages and deploys public and private SSL/TLS certificates for use with AWS services and internal resources
+VPC Endpoint,enables private connectivity between an Amazon VPC and supported AWS services or VPC endpoint services powered by AWS PrivateLink without requiring an internet gateway
+Network Access Control Lists,an optional stateless layer of security for VPC subnets that act as firewalls to control inbound and outbound traffic at the subnet level
